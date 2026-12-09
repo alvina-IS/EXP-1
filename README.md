@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | **Alvina Inayath Sha** | **Reg. No.:** | **26013515** |
+| **Name:** | **Alvina Sha** | **Reg. No.:** | **26013515** |
 |---|---|---|---|
 | **Date:** | **12-11-2026** | **Batch / Section:** | **26ODJ084**  |
 
